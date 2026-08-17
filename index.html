@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hemanth Dhamodharan | Candidate for Gas & Power Accountant at Oxy</title>
+    <style>
+        :root {
+            --oxy-navy: #002D62;
+            --oxy-red: #C8102E;
+            --oxy-dark: #1F2937;
+            --oxy-light: #F8FAFC;
+            --oxy-gray: #4B5563;
+            --oxy-border: #E5E7EB;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #FFFFFF;
+            color: var(--oxy-dark);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        
+        header {
+            background-color: var(--oxy-navy);
+            color: #FFFFFF;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        .header-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: 1.5px !important;
+            color: #FFFFFF;
+        }
+
+        .logo-text span {
+            color: var(--oxy-red);
+        }
+
+        .tagline {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px !important;
+            color: #D1D5DB;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem;
+        }
+
+        
+        h1 {
+            font-size: 2.2rem;
+            color: var(--oxy-navy);
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+        }
+
+        h2.section-header {
+            font-size: 1.35rem;
+            color: var(--oxy-navy) !important;
+            text-transform: uppercase;
+            letter-spacing: 1.5px !important;
+            border-bottom: 3px solid var(--oxy-navy);
+            padding-bottom: 0.4rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1.25rem;
+            font-weight: 800;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: var(--oxy-navy);
+            margin-bottom: 0.25rem;
+        }
+
+        p {
+            margin-bottom: 0.75rem;
+            color: var(--oxy-dark);
+        }
+
+        
+        .notice-box {
+            background-color: var(--oxy-light);
+            border-left: 4px solid var(--oxy-navy);
+            padding: 1rem 1.25rem;
+            margin-bottom: 1.5rem;
+            border-radius: 0 4px 4px 0;
+            font-size: 0.95rem;
+        }
+
+        .notice-box-title {
+            font-weight: 700;
+            color: var(--oxy-navy);
+            margin-bottom: 0.25rem;
+            text-transform: uppercase;
+            letter-spacing: 1px !important;
+            font-size: 0.85rem;
+        }
+
+        
+        .hero {
+            background-color: var(--oxy-light);
+            border-bottom: 1px solid var(--oxy-border);
+            padding: 2.5rem 0;
+        }
+
+        .hero-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .role-badge {
+            display: inline-block;
+            background-color: var(--oxy-navy);
+            color: #FFFFFF;
+            padding: 0.3rem 0.8rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px !important;
+            border-radius: 2px;
+            margin-bottom: 1rem;
+        }
+
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .skill-card {
+            border: 1px solid var(--oxy-border);
+            padding: 1rem;
+            border-radius: 4px;
+            background: #FFFFFF;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background-color: #E0E7FF;
+            color: var(--oxy-navy);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.2rem 0.5rem;
+            border-radius: 2px;
+            margin-top: 0.4rem;
+            text-transform: uppercase;
+            letter-spacing: 1px !important;
+        }
+
+        
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        li.bullet-item {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        li.bullet-item::before {
+            content: "■";
+            color: var(--oxy-red);
+            font-size: 0.75rem;
+            position: absolute;
+            left: 0;
+            top: 0.1rem;
+        }
+
+        .item-card {
+            border: 1px solid var(--oxy-border);
+            padding: 1.25rem;
+            margin-bottom: 1rem;
+            border-radius: 4px;
+            background-color: #FFFFFF;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .item-date {
+            font-size: 0.85rem;
+            color: var(--oxy-gray);
+            font-weight: 600;
+        }
+
+        
+        .ats-keyword {
+            font-weight: 700;
+            color: var(--oxy-navy);
+        }
+
+        footer {
+            background-color: var(--oxy-navy);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #FFFFFF;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo-text">OXY <span>|</span> CANDIDATE PORTAL</div>
+            <div class="tagline">Gas & Power Accountant Candidate Application</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="role-badge">Target Role: Gas & Power Accountant (Houston, TX)</div>
+            <h1>Hemanth Dhamodharan</h1>
+            <p><strong>Education:</strong> Bachelor of Science in Business Computer Information Systems (UNT | May 2026 | GPA: 3.2)</p>
+            <p><strong>Technical Focus:</strong> Advanced Excel Data Manipulation, SQL Queries, Financial Variance Analysis, AR/AP Reconciliation, and Trading Systems.</p>
+        </div>
+    </section>
+
+    <div class="container">
+
+        
+        <div class="notice-box">
+            <div class="notice-box-title">Academic Major Clarification Note</div>
+            <p>My official degree major is <strong>Business Computer Information Systems (BCIS)</strong>. Management Information Systems (MIS) was selected because BCIS was not listed, and MIS represents the closest equivalent academic discipline.</p>
+        </div>
+
+        
+        <h2 class="section-header">Candidate Profile</h2>
+        <div class="item-card">
+            <ul style="margin-top:0.25rem;">
+                <li class="bullet-item">Detail oriented Business Computer Information Systems graduate prepared for <span class="ats-keyword">Gas & Power Accountant</span> responsibilities at Oxy Houston.</li>
+                <li class="bullet-item">Hands on experience in <span class="ats-keyword">AR/AP invoice reconciliation</span>, automated data tracking, <span class="ats-keyword">month-end closing procedures</span>, and <span class="ats-keyword">variance analysis</span>.</li>
+                <li class="bullet-item">Proficient in executing data mining and manipulation using <span class="ats-keyword">Advanced Excel</span>, <span class="ats-keyword">SQL</span>, <span class="ats-keyword">Python</span>, and Business Intelligence platforms.</li>
+                <li class="bullet-item">Skilled in evaluating financial statements, confirming counterparty actualized volumes, and maintaining strict <span class="ats-keyword">GAAP compliance</span>.</li>
+            </ul>
+        </div>
+
+        
+        <h2 class="section-header">Core Qualifications</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Accounting & Finance</h3>
+                <span class="skill-tag">AR/AP Reconciliation</span>
+                <span class="skill-tag">GAAP Compliance</span>
+                <span class="skill-tag">Journal Entries</span>
+                <span class="skill-tag">Variance Analysis</span>
+                <span class="skill-tag">Margin Tie-outs</span>
+            </div>
+            <div class="skill-card">
+                <h3>Trading & Systems</h3>
+                <span class="skill-tag">Trade Systems</span>
+                <span class="skill-tag">System Testing</span>
+                <span class="skill-tag">Data Mining</span>
+                <span class="skill-tag">Process Improvement</span>
+                <span class="skill-tag">Settlements Reconciliation</span>
+            </div>
+            <div class="skill-card">
+                <h3>Technical Stack</h3>
+                <span class="skill-tag">Advanced Excel</span>
+                <span class="skill-tag">SQL & IBM Db2</span>
+                <span class="skill-tag">Python Analytics</span>
+                <span class="skill-tag">Tableau BI</span>
+                <span class="skill-tag">Linux & JCL</span>
+            </div>
+        </div>
+
+        
+        <h2 class="section-header">Relevant Coursework Matched To Job Requirements</h2>
+        
+        <div class="notice-box">
+            <div class="notice-box-title">Course Verification Note</div>
+            <p>Note: Some listed courses below are omitted from my standard resume due to page length constraints, but all coursework is fully verifiable via my LinkedIn profile.</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Accounting Principles I</h3>
+                <p style="font-size:0.85rem;">Financial statement interpretation, asset/liability analysis, and revenue reporting process.</p>
+                <span class="skill-tag">Financial Statements</span>
+            </div>
+            <div class="skill-card">
+                <h3>Accounting Principles II</h3>
+                <p style="font-size:0.85rem;">Cost behavior analysis, operational budgeting, and managerial decision making systems.</p>
+                <span class="skill-tag">Cost Accounting</span>
+            </div>
+            <div class="skill-card">
+                <h3>Business Statistics with Spreadsheets</h3>
+                <p style="font-size:0.85rem;">Statistical inference, analysis of variance, correlation, and multiple regression models in spreadsheets.</p>
+                <span class="skill-tag">Variance Analysis</span>
+            </div>
+            <div class="skill-card">
+                <h3>Data Analysis with Spreadsheets</h3>
+                <p style="font-size:0.85rem;">Numerical data extraction, time series analysis, sampling techniques, and data presentation.</p>
+                <span class="skill-tag">Data Mining</span>
+            </div>
+            <div class="skill-card">
+                <h3>Analysis of Business Information Systems</h3>
+                <p style="font-size:0.85rem;">System implementations, process improvement methodology, task definition, and documentation.</p>
+                <span class="skill-tag">System Testing</span>
+            </div>
+            <div class="skill-card">
+                <h3>Introduction to Database Applications</h3>
+                <p style="font-size:0.85rem;">Data structures, relational database management, data modeling, and user query language.</p>
+                <span class="skill-tag">SQL Management</span>
+            </div>
+            <div class="skill-card">
+                <h3>Finance</h3>
+                <p style="font-size:0.85rem;">Present value calculations, banking mechanics, financial reporting evaluation, and capital decisions.</p>
+                <span class="skill-tag">Financial Analysis</span>
+            </div>
+            <div class="skill-card">
+                <h3>Legal and Ethical Environment of Business</h3>
+                <p style="font-size:0.85rem;">Contract basics, Uniform Commercial Code applications, and regulatory compliance standards.</p>
+                <span class="skill-tag">Contract Law</span>
+            </div>
+            <div class="skill-card">
+                <h3>Organizational Behavior</h3>
+                <p style="font-size:0.85rem;">Cross-functional communication, team decision dynamics, and performance structures.</p>
+                <span class="skill-tag">Team Leadership</span>
+            </div>
+            <div class="skill-card">
+                <h3>Enterprise Programming</h3>
+                <p style="font-size:0.85rem;">Advanced Java systems, database connectivity services, and object-oriented business applications.</p>
+                <span class="skill-tag">System Architecture</span>
+            </div>
+        </div>
+
+        
+        <h2 class="section-header">Technical Projects & System Testing Experience</h2>
+
+        <div class="item-card">
+            <div class="item-header">
+                <h3>Campground Reservation Database System</h3>
+                <span class="item-date">Spring 2025 | SQL, IBM Db2</span>
+            </div>
+            <ul>
+                <li class="bullet-item">Architected 4+ table schemas in <span class="ats-keyword">IBM Db2</span> utilizing primary keys and foreign indexes to guarantee complete transactional data integrity.</li>
+                <li class="bullet-item">Engineered 7+ complex SQL queries leveraging multi-table joins and aggregations to generate operational business intelligence reports.</li>
+                <li class="bullet-item">Executed occupancy trend data mining to evaluate usage patterns, aligning with dataset auditing requirements.</li>
+            </ul>
+        </div>
+
+        <div class="item-card">
+            <div class="item-header">
+                <h3>Product Profitability & Geographic Analysis</h3>
+                <span class="item-date">Fall 2024 | Tableau BI, Advanced Excel</span>
+            </div>
+            <ul>
+                <li class="bullet-item">Built an interactive <span class="ats-keyword">Tableau</span> dashboard tracking revenue, volume, and profit margins across diverse business subcategories.</li>
+                <li class="bullet-item">Created profit indicators to identify performance variances between key product divisions.</li>
+                <li class="bullet-item">Applied geographic filters to isolate financial deficits and facilitate resource allocation decisions.</li>
+            </ul>
+        </div>
+
+        <div class="item-card">
+            <div class="item-header">
+                <h3>Library Data Tracking System</h3>
+                <span class="item-date">Summer 2024 | Python, JSON</span>
+            </div>
+            <ul>
+                <li class="bullet-item">Programmed automated inventory methods in Python utilizing object-oriented principles and structured JSON storage.</li>
+                <li class="bullet-item">Implemented complete CRUD operations to record transactions, maintain customer records, and reconcile account ledgers.</li>
+                <li class="bullet-item">Automated loan status updates and financial fee calculations to eliminate manual reporting discrepancies.</li>
+            </ul>
+        </div>
+
+        
+        <h2 class="section-header">Certifications & Job Simulations</h2>
+        
+        <div class="item-card">
+            <ul>
+                <li class="bullet-item"><strong>Microsoft Office Specialist: Excel Associate (Excel 2019):</strong> Verified expertise in complex spreadsheet data manipulation, formula creation, and data mining (Spring 2024).</li>
+                <li class="bullet-item"><strong>Datacom Automation AI Accelerator Simulation:</strong> Process analysis, system specification design, structured technical documentation, and workflow mapping (Spring 2026).</li>
+                <li class="bullet-item"><strong>Quantium Data Analytics Simulation:</strong> Data cleaning, validation, statistical analysis, transaction integrity verification, and dataset segmentation using Python (Spring 2025).</li>
+                <li class="bullet-item"><strong>Boston Consulting Group (BCG) Data Science Simulation:</strong> Financial hypothesis testing, mathematical modeling, and complex data visualization (Spring 2025).</li>
+                <li class="bullet-item"><strong>IBM Z Xplore Advanced Badge:</strong> Mainframe data management, z/OS operations, JCL, Unix, and batch processing (Fall 2024).</li>
+            </ul>
+        </div>
+
+    </div>
+
+    
+
+</body>
+</html>
